@@ -10,7 +10,6 @@
 - [Google Cybersecurity Professional Certificate](https://coursera.org/share/3d22a9b4dc274cf37a7f1a5d015b476b)
 
 <h2> 🤳 Connect with me:</h2>
-
 [linkedin]: https://www.linkedin.com/in/stephenkchanda/
 
 <!--
